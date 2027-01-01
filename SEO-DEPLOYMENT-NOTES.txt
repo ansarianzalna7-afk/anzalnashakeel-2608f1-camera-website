@@ -1,0 +1,9 @@
+CAMERAX SEO DEPLOYMENT NOTES
+
+1. Upload all files and folders in this CAMERAX folder to the root of the GitHub repository.
+2. Confirm GitHub Pages is publishing the main branch and the correct folder.
+3. Open https://anzalna7-afk.github.io/anzalna-camerwebsite-2608f1/robots.txt and https://anzalna7-afk.github.io/anzalna-camerwebsite-2608f1/sitemap.xml to confirm they load.
+4. In Seobility, run a fresh audit after GitHub Pages has deployed the new files.
+5. The www/non-www redirect warning is controlled by hosting and DNS. GitHub Pages project sites do not provide a general server redirect rule for this repository URL. Do not add a fake www URL or DNS record.
+6. Backlinks and genuine social-profile links cannot be created by HTML. Add social links only after real official CAMERAX profiles exist.
+7. Contact form delivery requires a backend or form service; the current front-end demo does not send messages.

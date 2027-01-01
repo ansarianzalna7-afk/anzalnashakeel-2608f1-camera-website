@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anzalna7-afk.github.io/anzalna-camerwebsite-2608f1/sitemap.xml
